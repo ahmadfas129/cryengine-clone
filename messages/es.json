@@ -1,0 +1,123 @@
+{
+    "nav": {
+        "home": "Inicio",
+        "news": "Noticias",
+        "product": "Producto",
+        "showcase": "Escaparate",
+        "learn": "Aprender",
+        "community": "Comunidad",
+        "pricing": "Precios",
+        "download": "Descargar",
+        "admin": "Admin",
+        "adminDashboard": "Panel de Admin",
+        "login": "Iniciar Sesión",
+        "language": "Idioma"
+    },
+    "home": {
+        "title": "Sdkgameng",
+        "subtitle": "La plataforma de desarrollo de juegos más potente",
+        "description": "Crea experiencias de entretenimiento de clase mundial con Sdkgameng",
+        "getStarted": "Comenzar",
+        "learnMore": "Más Información"
+    },
+    "pricing": {
+        "title": "Elige Tu Plan",
+        "subtitle": "Selecciona el plan perfecto para tus necesidades de desarrollo de juegos",
+        "free": {
+            "name": "Gratis",
+            "price": "$0",
+            "period": "/mes",
+            "description": "Perfecto para desarrolladores indie y aficionados",
+            "features": {
+                "engine": "Acceso completo al motor",
+                "core": "Todas las funciones principales",
+                "support": "Soporte comunitario",
+                "docs": "Documentación básica",
+                "royalty": "5% de regalías después de $5K de ingresos",
+                "projects": "Proyectos ilimitados"
+            },
+            "cta": "Comenzar"
+        },
+        "pro": {
+            "name": "Pro",
+            "price": "$99",
+            "period": "/mes",
+            "description": "Para estudios profesionales y equipos",
+            "badge": "Recomendado",
+            "features": {
+                "free": "Todo en Gratis",
+                "priority": "Soporte prioritario",
+                "tools": "Herramientas y plugins avanzados",
+                "docs": "Documentación premium",
+                "royalty": "Tasa de regalías del 3%",
+                "source": "Acceso al código fuente",
+                "early": "Acceso anticipado a funciones",
+                "collab": "Herramientas de colaboración en equipo"
+            },
+            "cta": "Iniciar Plan Pro",
+            "processing": "Procesando..."
+        },
+        "enterprise": {
+            "name": "Empresa",
+            "price": "Personalizado",
+            "description": "Soluciones personalizadas para grandes organizaciones",
+            "features": {
+                "pro": "Todo en Pro",
+                "support": "Equipo de soporte dedicado",
+                "licensing": "Términos de licencia personalizados",
+                "deployment": "Implementación local",
+                "royalty": "Acuerdo de regalías personalizado",
+                "training": "Capacitación e incorporación",
+                "sla": "Garantías SLA",
+                "integrations": "Integraciones personalizadas"
+            },
+            "cta": "Contactar Ventas"
+        },
+        "faq": {
+            "title": "Preguntas Frecuentes",
+            "q1": {
+                "question": "¿Cuál es la estructura de regalías?",
+                "answer": "Nivel gratuito: 5% de regalías después de los primeros $5K de ingresos por proyecto. Nivel Pro: 3% de regalías. Empresa: Términos personalizados."
+            },
+            "q2": {
+                "question": "¿Puedo cambiar de plan más tarde?",
+                "answer": "¡Sí! Puedes actualizar o degradar tu plan en cualquier momento. Los cambios surten efecto inmediatamente."
+            },
+            "q3": {
+                "question": "¿Qué métodos de pago aceptan?",
+                "answer": "Aceptamos todas las principales tarjetas de crédito a través de Stripe, PayPal y transferencias bancarias para clientes empresariales."
+            },
+            "q4": {
+                "question": "¿Hay una prueba gratuita para Pro?",
+                "answer": "¡Sí! Ofrecemos una prueba gratuita de 30 días para el plan Pro sin necesidad de tarjeta de crédito."
+            }
+        }
+    },
+    "admin": {
+        "title": "Panel de Administración",
+        "stats": {
+            "totalUsers": "Usuarios Totales",
+            "activeUsers": "Usuarios Activos",
+            "revenue": "Ingresos"
+        },
+        "recentUsers": "Usuarios Recientes",
+        "quickActions": "Acciones Rápidas"
+    },
+    "success": {
+        "title": "¡Pago Exitoso!",
+        "message": "Gracias por tu compra. Tu suscripción ha sido activada.",
+        "sessionId": "ID de Sesión:",
+        "home": "Ir a Inicio",
+        "pricing": "Ver Precios",
+        "note": "Recibirás un correo de confirmación en breve con los detalles de tu suscripción."
+    },
+    "cancel": {
+        "title": "Pago Cancelado",
+        "message": "Tu pago fue cancelado. No se han realizado cargos a tu cuenta.",
+        "whatHappened": "¿Qué pasó?",
+        "explanation": "Cancelaste el proceso de pago antes de completarlo.",
+        "tryAgain": "Intentar de Nuevo",
+        "home": "Ir a Inicio",
+        "help": "¿Necesitas ayuda? Contacta a nuestro equipo de soporte"
+    }
+}

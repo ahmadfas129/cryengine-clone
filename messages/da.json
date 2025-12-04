@@ -1,0 +1,123 @@
+{
+  "nav": {
+    "home": "Hjem",
+    "news": "Nyheder",
+    "product": "Produkt",
+    "showcase": "Showcase",
+    "learn": "Learn",
+    "community": "Community",
+    "pricing": "Priser",
+    "download": "Download",
+    "admin": "Admin",
+    "adminDashboard": "Admin Dashboard",
+    "login": "Log ind",
+    "language": "Sprog"
+  },
+  "home": {
+    "title": "Sdkgameng",
+    "subtitle": "The most powerful game development platform",
+    "description": "Create world-class entertainment experiences with Sdkgameng",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Select the perfect plan for your game development needs",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/month",
+      "description": "Perfect for indie developers and hobbyists",
+      "features": {
+        "engine": "Full engine access",
+        "core": "All core features",
+        "support": "Community support",
+        "docs": "Basic documentation",
+        "royalty": "5% royalty after $5K revenue",
+        "projects": "Unlimited projects"
+      },
+      "cta": "Get Started"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$99",
+      "period": "/month",
+      "description": "For professional studios and teams",
+      "badge": "Recommended",
+      "features": {
+        "free": "Everything in Free",
+        "priority": "Priority support",
+        "tools": "Advanced tools & plugins",
+        "docs": "Premium documentation",
+        "royalty": "3% royalty rate",
+        "source": "Source code access",
+        "early": "Early feature access",
+        "collab": "Team collaboration tools"
+      },
+      "cta": "Start Pro Plan",
+      "processing": "Processing..."
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "Custom",
+      "description": "Tailored solutions for large organizations",
+      "features": {
+        "pro": "Everything in Pro",
+        "support": "Dedicated support team",
+        "licensing": "Custom licensing terms",
+        "deployment": "On-premise deployment",
+        "royalty": "Custom royalty agreement",
+        "training": "Training & onboarding",
+        "sla": "SLA guarantees",
+        "integrations": "Custom integrations"
+      },
+      "cta": "Contact Sales"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": {
+        "question": "What is the royalty structure?",
+        "answer": "Free tier: 5% royalty after first $5K revenue per project. Pro tier: 3% royalty. Enterprise: Custom terms."
+      },
+      "q2": {
+        "question": "Can I switch plans later?",
+        "answer": "Yes! You can upgrade or downgrade your plan at any time. Changes take effect immediately."
+      },
+      "q3": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit cards through Stripe, PayPal, and wire transfers for Enterprise customers."
+      },
+      "q4": {
+        "question": "Is there a free trial for Pro?",
+        "answer": "Yes! We offer a 30-day free trial for the Pro plan with no credit card required."
+      }
+    }
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "stats": {
+      "totalUsers": "Total Users",
+      "activeUsers": "Active Users",
+      "revenue": "Revenue"
+    },
+    "recentUsers": "Recent Users",
+    "quickActions": "Quick Actions"
+  },
+  "success": {
+    "title": "Payment Successful!",
+    "message": "Thank you for your purchase. Your subscription has been activated.",
+    "sessionId": "Session ID:",
+    "home": "Go to Homepage",
+    "pricing": "View Pricing",
+    "note": "You will receive a confirmation email shortly with your subscription details."
+  },
+  "cancel": {
+    "title": "Payment Cancelled",
+    "message": "Your payment was cancelled. No charges have been made to your account.",
+    "whatHappened": "What happened?",
+    "explanation": "You cancelled the checkout process before completing your payment.",
+    "tryAgain": "Try Again",
+    "home": "Go to Homepage",
+    "help": "Need help? Contact our support team"
+  }
+}

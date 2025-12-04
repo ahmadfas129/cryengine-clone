@@ -1,0 +1,252 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-2xl);
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.02em;
+}
+
+.button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.button:active::before {
+    width: 400px;
+    height: 400px;
+}
+
+/* Primary Button - Main CTA */
+.button-primary {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+    color: white;
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.4), 0 2px 8px rgba(14, 165, 233, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.button-primary:hover {
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.6), 0 4px 12px rgba(14, 165, 233, 0.3), 0 0 40px rgba(14, 165, 233, 0.2);
+}
+
+.button-primary:active {
+    transform: translateY(-1px);
+}
+
+/* Secondary Button - Alternative CTA */
+.button-secondary {
+    background: rgba(14, 165, 233, 0.1);
+    color: var(--color-accent-light);
+    border: 2px solid var(--color-accent-primary);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.button-secondary:hover {
+    background: rgba(14, 165, 233, 0.2);
+    border-color: var(--color-accent-light);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3), 0 0 30px rgba(14, 165, 233, 0.15);
+}
+
+/* Ghost Button - Subtle Actions */
+.button-ghost {
+    background: transparent;
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border-primary);
+}
+
+.button-ghost:hover {
+    background: rgba(14, 165, 233, 0.1);
+    color: var(--color-accent-light);
+    border-color: var(--color-accent-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.2);
+}
+
+/* Danger Button - Delete/Warning Actions */
+.button-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.button-danger:hover {
+    background: linear-gradient(135deg, #f87171 0%, #ef4444 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(239, 68, 68, 0.6), 0 0 40px rgba(239, 68, 68, 0.2);
+}
+
+/* Success Button - Positive Actions */
+.button-success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.button-success:hover {
+    background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.6), 0 0 40px rgba(16, 185, 129, 0.2);
+}
+
+/* Premium Button - Special CTAs */
+.button-premium {
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+    color: white;
+    box-shadow: 0 4px 16px rgba(139, 92, 246, 0.4), 0 2px 8px rgba(139, 92, 246, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.button-premium::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), transparent);
+    border-radius: var(--radius-lg);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.button-premium:hover::after {
+    opacity: 1;
+}
+
+.button-premium:hover {
+    background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.6), 0 0 40px rgba(139, 92, 246, 0.2);
+}
+
+/* Sizes */
+.button-sm {
+    padding: var(--spacing-xs) var(--spacing-lg);
+    font-size: var(--font-size-sm);
+    border-radius: var(--radius-md);
+}
+
+.button-md {
+    padding: var(--spacing-sm) var(--spacing-xl);
+    font-size: var(--font-size-base);
+    border-radius: var(--radius-lg);
+}
+
+.button-lg {
+    padding: var(--spacing-md) var(--spacing-2xl);
+    font-size: var(--font-size-lg);
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+}
+
+.button-xl {
+    padding: var(--spacing-lg) var(--spacing-3xl);
+    font-size: var(--font-size-xl);
+    border-radius: var(--radius-xl);
+    font-weight: 700;
+}
+
+/* Full Width */
+.button-full {
+    width: 100%;
+}
+
+/* Icon Buttons */
+.button-icon {
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+}
+
+.button-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Loading State */
+.button-loading {
+    position: relative;
+    color: transparent;
+    pointer-events: none;
+}
+
+.button-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: button-spin 0.6s linear infinite;
+}
+
+@keyframes button-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Disabled State */
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.button:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Button Group */
+.button-group {
+    display: inline-flex;
+    gap: var(--spacing-sm);
+}
+
+.button-group .button {
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .button-lg {
+        padding: var(--spacing-sm) var(--spacing-xl);
+        font-size: var(--font-size-base);
+    }
+
+    .button-xl {
+        padding: var(--spacing-md) var(--spacing-2xl);
+        font-size: var(--font-size-lg);
+    }
+}
